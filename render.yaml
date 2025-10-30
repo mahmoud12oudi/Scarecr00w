@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: scarecr00w
+    env: node
+    region: oregon
+    plan: free
+    buildCommand: |
+      cd client && npm install && npm run build
+    startCommand: |
+      cd server && npm install && npm start
+    repo: https://github.com/mahmoud12oudi/Scarecr00w
+    branch: main
+    autoDeploy: true

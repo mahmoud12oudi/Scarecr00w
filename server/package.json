@@ -1,0 +1,12 @@
+{
+  "name": "scarecr00w-server",
+  "version": "1.0.0",
+  "main": "server-proxy.js",
+  "scripts": {
+    "start": "node server-proxy.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "node-fetch": "^2.6.7"
+  }
+}
