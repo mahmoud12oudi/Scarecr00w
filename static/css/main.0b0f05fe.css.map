@@ -1,0 +1,1 @@
+{"version":3,"file":"static/css/main.0b0f05fe.css","mappings":"AAAA,KACE,qBAAsB,CACtB,UAAW,CACX,4BAA8B,CAE9B,YAAa,CADb,iBAEF,CAEA,GACE,UACF","sources":["App.css"],"sourcesContent":["body {\n  background-color: #111;\n  color: #fff;\n  font-family: Arial, sans-serif;\n  text-align: center;\n  padding: 50px;\n}\n\nh1 {\n  color: #ff6600;\n}"],"names":[],"sourceRoot":""}

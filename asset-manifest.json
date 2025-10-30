@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Scarecr00w/static/css/main.0b0f05fe.css",
+    "main.js": "/Scarecr00w/static/js/main.07153e16.js",
+    "index.html": "/Scarecr00w/index.html",
+    "main.0b0f05fe.css.map": "/Scarecr00w/static/css/main.0b0f05fe.css.map",
+    "main.07153e16.js.map": "/Scarecr00w/static/js/main.07153e16.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0b0f05fe.css",
+    "static/js/main.07153e16.js"
+  ]
+}
